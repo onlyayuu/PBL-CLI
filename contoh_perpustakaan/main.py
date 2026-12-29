@@ -6,7 +6,6 @@ import os
 
 HARGA_PER_KG = 4500
 
-
 ds.siapkan_tabel(
     "transaksi",
     ["id", "nama", "no_hp", "berat", "total_biaya", "tanggal", "status"]
